@@ -1,19 +1,19 @@
 export default function Portfolio() {
   const services = [
     {
-      title: "Data Pipeline Engineering",
+      title: "ETL & Pipeline Engineering",
       desc: "Production-grade ETL/ELT pipelines on AWS, Spark, Airflow, and dbt.",
     },
     {
-      title: "Startup Data Platforms",
+      title: "Cloud Data Architecture",
       desc: "Cloud-native analytics stacks for early-stage startups and SaaS products.",
     },
     {
-      title: "Web Scraping & Automation",
+      title: "Distributed Data Collection",
       desc: "Scalable Playwright scraping systems with orchestration and monitoring.",
     },
     {
-      title: "Analytics Engineering",
+      title: "Analytics Engineering & dbt",
       desc: "dbt modeling, warehouse optimization, and business-ready analytics layers.",
     },
   ];
@@ -52,7 +52,7 @@ export default function Portfolio() {
         "Implemented SCD Type 2 tracking for historical price movement.",
         "Deployed live dashboard with automated Airflow orchestration.",
       ],
-      github: "https://github.com/",
+      github: "https://github.com/spiderdevkat/Real-Estate-Project",
       demo: "https://proptrack-india.vercel.app",
     },
   ];
@@ -63,33 +63,33 @@ export default function Portfolio() {
       <section className="relative border-b border-white/10">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.25),transparent_40%)]" />
 
-        <div className="max-w-7xl mx-auto px-6 py-24 relative z-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24 relative z-10">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-green-500/20 bg-green-500/10 text-green-400 text-sm mb-6">
                 <div className="h-2 w-2 rounded-full bg-green-400 animate-pulse" />
-                Available for freelance & startup consulting
+                Building scalable cloud-native data platforms
               </div>
 
               <p className="uppercase tracking-[0.3em] text-sm text-indigo-400 mb-5">
                 Data Engineer · AWS · Databricks
               </p>
 
-              <h1 className="text-5xl lg:text-8xl font-black leading-[0.95] mb-8">
+              <h1 className="text-4xl sm:text-5xl lg:text-8xl font-black leading-[0.95] mb-6 lg:mb-8">
                 Devender
                 <br />
                 Kataria
               </h1>
 
-              <p className="text-xl text-gray-300 leading-relaxed max-w-2xl mb-10">
-                I build production-grade data platforms for startups and modern engineering teams. Specialized in AWS, Databricks, Spark, Airflow, dbt, and scalable cloud-native analytics infrastructure.
+              <p className="text-base sm:text-lg lg:text-xl text-gray-300 leading-relaxed max-w-2xl mb-8 lg:mb-10">
+                I build production-grade cloud-native data platforms using AWS, Spark, Airflow, dbt, and modern analytics engineering practices.
               </p>
 
-              <div className="flex flex-wrap gap-5">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
                 <a
                   href="https://www.linkedin.com/in/devender-kataria-a2516b1b9/"
                   target="_blank"
-                  className="px-6 py-3 rounded-2xl bg-white text-black font-semibold hover:scale-105 transition"
+                  className="w-full sm:w-auto text-center px-6 py-3 rounded-2xl bg-white text-black font-semibold hover:scale-105 transition"
                 >
                   LinkedIn
                 </a>
@@ -97,9 +97,17 @@ export default function Portfolio() {
                 <a
                   href="https://github.com/spiderdevkat"
                   target="_blank"
-                  className="px-6 py-3 rounded-2xl border border-white/20 hover:bg-white/10 transition"
+                  className="w-full sm:w-auto text-center px-6 py-3 rounded-2xl border border-white/20 hover:bg-white/10 transition"
                 >
                   GitHub
+                </a>
+
+                <a
+                  href="/Devender_Kataria_Resume.pdf"
+                  target="_blank"
+                  className="w-full sm:w-auto text-center px-6 py-3 rounded-2xl border border-white/20 hover:bg-white/10 transition"
+                >
+                  Resume
                 </a>
 
                 <a
@@ -121,7 +129,7 @@ export default function Portfolio() {
                 <div className="relative z-10">
                   <div className="flex items-center gap-5 mb-8">
                     <img
-                      src="/profile.jpg"
+                      src="/profile.png"
                       alt="Devender Kataria"
                       className="h-24 w-24 rounded-3xl object-cover border border-white/10"
                     />
@@ -183,23 +191,23 @@ export default function Portfolio() {
       </section>
 
       {/* Services */}
-      <section className="max-w-7xl mx-auto px-6 py-24">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
         <div className="mb-16 text-center">
           <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
-            Services
+            Core Expertise
           </p>
 
-          <h2 className="text-5xl font-black mb-6">
-            Helping Startups Build Reliable Data Systems
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-5 lg:mb-6">
+            Engineering Modern Data Platforms
           </h2>
 
           <p className="text-gray-400 max-w-3xl mx-auto text-lg leading-relaxed">
-            I help startups and modern teams build scalable analytics infrastructure,
-            automated pipelines, scraping systems, and cloud-native data platforms.
+            Focused on scalable ETL systems, analytics engineering, orchestration,
+            cloud infrastructure, and production-grade data architecture.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
           {services.map((service) => (
             <div
               key={service.title}
@@ -221,12 +229,12 @@ export default function Portfolio() {
 
       {/* Architecture */}
       <section className="border-y border-white/10 bg-white/[0.02]">
-        <div className="max-w-7xl mx-auto px-6 py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
           <div className="mb-16">
             <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
               System Design
             </p>
-            <h2 className="text-5xl font-black mb-6">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-5 lg:mb-6">
               PropTrack India Architecture
             </h2>
             <p className="text-gray-400 max-w-3xl text-lg leading-relaxed">
@@ -235,7 +243,7 @@ export default function Portfolio() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-7 gap-4 items-center">
+          <div className="hidden lg:grid lg:grid-cols-7 gap-4 items-center">
             {[
               "Playwright Scraper",
               "S3 Bronze",
@@ -259,7 +267,31 @@ export default function Portfolio() {
             ))}
           </div>
 
-          <div className="grid md:grid-cols-4 gap-6 mt-16">
+          <div className="lg:hidden space-y-4 mt-10">
+            {[
+              "Playwright Scraper",
+              "S3 Bronze",
+              "AWS Glue",
+              "S3 Silver",
+              "PostgreSQL SCD2",
+              "dbt Gold",
+              "Next.js Dashboard",
+            ].map((step, idx) => (
+              <div key={step} className="flex flex-col items-center">
+                <div className="w-full p-5 rounded-3xl border border-white/10 bg-black/40 text-center font-semibold">
+                  {step}
+                </div>
+            
+                {idx !== 6 && (
+                  <div className="text-indigo-400 text-2xl py-2">
+                    ↓
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6 mt-12 lg:mt-16">
             {[
               ["180+", "Listings Scraped / Day"],
               ["155+", "Historical SCD2 Records"],
@@ -270,7 +302,7 @@ export default function Portfolio() {
                 key={label}
                 className="p-8 rounded-[2rem] border border-white/10 bg-black/40"
               >
-                <h3 className="text-5xl font-black mb-3">{num}</h3>
+                <h3 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-3">{num}</h3>
                 <p className="text-gray-400">{label}</p>
               </div>
             ))}
@@ -279,7 +311,7 @@ export default function Portfolio() {
       </section>
 
       {/* About */}
-      <section className="max-w-7xl mx-auto px-6 py-24">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-16">
           <div>
             <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
@@ -324,7 +356,7 @@ export default function Portfolio() {
 
       {/* Experience */}
       <section className="border-y border-white/10 bg-white/[0.02]">
-        <div className="max-w-7xl mx-auto px-6 py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
           <div className="mb-16">
             <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
               Experience
@@ -364,7 +396,7 @@ export default function Portfolio() {
       </section>
 
       {/* Projects */}
-      <section className="max-w-7xl mx-auto px-6 py-24">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
         <div className="mb-16">
           <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
             Featured Project
@@ -378,12 +410,12 @@ export default function Portfolio() {
           {projects.map((project) => (
             <div
               key={project.title}
-              className="rounded-[2rem] overflow-hidden border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02]"
+              className="rounded-[1.5rem] lg:rounded-[2rem] overflow-hidden border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02]"
             >
               <div className="grid lg:grid-cols-2">
-                <div className="p-10 border-r border-white/10">
+                <div className="p-6 sm:p-8 lg:p-10 border-b lg:border-b-0 lg:border-r border-white/10">
                   <p className="text-indigo-400 mb-3">{project.subtitle}</p>
-                  <h3 className="text-5xl font-black mb-6">
+                  <h3 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-5 lg:mb-6">
                     {project.title}
                   </h3>
 
@@ -395,7 +427,7 @@ export default function Portfolio() {
                     <a
                       href={project.demo}
                       target="_blank"
-                      className="px-6 py-3 rounded-2xl bg-white text-black font-semibold hover:scale-105 transition"
+                      className="w-full sm:w-auto text-center px-6 py-3 rounded-2xl bg-white text-black font-semibold hover:scale-105 transition"
                     >
                       Live Demo
                     </a>
@@ -403,14 +435,14 @@ export default function Portfolio() {
                     <a
                       href={project.github}
                       target="_blank"
-                      className="px-6 py-3 rounded-2xl border border-white/20 hover:bg-white/10 transition"
+                      className="w-full sm:w-auto text-center px-6 py-3 rounded-2xl border border-white/20 hover:bg-white/10 transition"
                     >
                       GitHub Repo
                     </a>
                   </div>
                 </div>
 
-                <div className="p-10 flex flex-col justify-between">
+                <div className="p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
                   <div>
                     <h4 className="text-2xl font-bold mb-6">Highlights</h4>
 
@@ -439,7 +471,7 @@ export default function Portfolio() {
 
       {/* Certifications */}
       <section className="border-y border-white/10 bg-white/[0.02]">
-        <div className="max-w-7xl mx-auto px-6 py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
           <div className="mb-16">
             <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
               Certifications
@@ -449,7 +481,7 @@ export default function Portfolio() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
             {[
               "AWS Certified Data Engineer Associate",
               "Databricks Data Engineer Professional",
@@ -468,7 +500,7 @@ export default function Portfolio() {
       </section>
 
       {/* Contact */}
-      <section className="max-w-5xl mx-auto px-6 py-24 text-center">
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24 text-center">
         <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
           Contact
         </p>
@@ -478,16 +510,16 @@ export default function Portfolio() {
         </h2>
 
         <p className="text-gray-300 text-lg leading-relaxed mb-10 max-w-2xl mx-auto">
-          Open to data engineering opportunities, cloud platform projects,
-          and scalable analytics systems.
+          Passionate about scalable data systems, cloud-native analytics,
+          and modern data engineering architecture.
         </p>
 
-        <div className="flex justify-center flex-wrap gap-5">
+        <div className="flex flex-col sm:flex-row justify-center gap-4">
           <a
             href="mailto:devender20025090@gmail.com"
             className="px-8 py-4 rounded-2xl bg-white text-black font-semibold hover:scale-105 transition"
           >
-            Email Me
+            Connect With Me
           </a>
 
           <a
