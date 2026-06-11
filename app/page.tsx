@@ -40,22 +40,38 @@ export default function Portfolio() {
   ];
 
   const projects = [
-    {
-      title: "PropTrack India",
-      subtitle: "Real Estate Intelligence Platform",
-      desc: "Production-grade data platform scraping multi-source real estate data and transforming it into analytics-ready insights.",
-      stack:
-        "Python · Playwright · AWS · PostgreSQL · dbt · Airflow · Terraform · Next.js",
-      highlights: [
-        "Scrapes 180+ listings/day from MagicBricks, 99acres & SquareYards.",
-        "Built Bronze → Silver → Gold Medallion data architecture.",
-        "Implemented SCD Type 2 tracking for historical price movement.",
-        "Deployed live dashboard with automated Airflow orchestration.",
-      ],
-      github: "https://github.com/spiderdevkat/Real-Estate-Project",
-      demo: "https://proptrack-india.vercel.app",
-    },
-  ];
+  {
+    title: "PropTrack India",
+    subtitle: "Real Estate Intelligence Platform",
+    desc: "Production-grade data platform scraping multi-source real estate data and transforming it into analytics-ready insights.",
+    stack:
+      "Python · Playwright · AWS · PostgreSQL · dbt · Airflow · Terraform · Next.js",
+    highlights: [
+      "Scrapes 180+ listings/day from MagicBricks, 99acres & SquareYards.",
+      "Built Bronze → Silver → Gold Medallion data architecture.",
+      "Implemented SCD Type 2 tracking for historical price movement.",
+      "Deployed live dashboard with automated Airflow orchestration.",
+    ],
+    github: "https://github.com/spiderdevkat/Real-Estate-Project",
+    demo: "https://proptrack-india.vercel.app",
+  },
+
+  {
+    title: "IPL Analytics",
+    subtitle: "Sports Analytics Platform",
+    desc: "Interactive cricket analytics platform built using Python and PowerBI to analyze IPL historical datasets, uncover team trends, player performance insights, venue statistics and match-winning patterns.",
+    stack:
+      "Python · Pandas · NumPy · Plotly · Streamlit · PowerBI",
+    highlights: [
+      "Analyzed IPL historical datasets spanning multiple seasons.",
+      "Built interactive dashboards for teams, venues and player analytics.",
+      "Implemented reusable Pandas-based transformation pipelines.",
+      "Generated trend-based insights and performance metrics.",
+    ],
+    github: "https://github.com/spiderdevkat/ipl_analytics",
+    demo: "https://github.com/spiderdevkat/ipl_analytics",
+  },
+];
 
   return (
     <main className="min-h-screen bg-black text-white overflow-x-hidden">
@@ -72,7 +88,7 @@ export default function Portfolio() {
               </div>
 
               <p className="uppercase tracking-[0.3em] text-sm text-indigo-400 mb-5">
-                Data Engineer · AWS · Databricks
+                Data Engineer · Analytics Engineer · AWS · Databricks
               </p>
 
               <h1 className="text-4xl sm:text-5xl lg:text-8xl font-black leading-[0.95] mb-6 lg:mb-8">
@@ -82,7 +98,7 @@ export default function Portfolio() {
               </h1>
 
               <p className="text-base sm:text-lg lg:text-xl text-gray-300 leading-relaxed max-w-2xl mb-8 lg:mb-10">
-                I build production-grade cloud-native data platforms using AWS, Spark, Airflow, dbt, and modern analytics engineering practices.
+                I build production-grade data platforms and analytics products using AWS, Spark, Airflow, dbt, Python, PowerBI and modern cloud-native engineering practices.
               </p>
 
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
@@ -173,7 +189,7 @@ export default function Portfolio() {
 
                   <div className="p-5 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600">
                     <p className="text-sm opacity-80 mb-2">
-                      Featured Project
+                      Featured Engineering Projects
                     </p>
                     <h4 className="text-2xl font-bold mb-2">
                       PropTrack India
@@ -319,14 +335,11 @@ export default function Portfolio() {
             </p>
 
             <h2 className="text-4xl font-black mb-6">
-              Data Engineering With Production Impact
+              Data Engineering & Analytics Systems
             </h2>
 
             <p className="text-gray-300 leading-relaxed text-lg">
-              I work on cloud-native data platforms involving ETL orchestration,
-              Spark optimization, infrastructure automation, and analytics
-              engineering. My experience spans AWS, Databricks, Airflow,
-              PostgreSQL, dbt, and scalable data architecture.
+              I design and build cloud-native data platforms, analytics systems and data products. My experience spans ETL orchestration, Spark optimization, analytics engineering, infrastructure automation, data modeling and scalable AWS-based architectures.
             </p>
           </div>
 
@@ -354,6 +367,55 @@ export default function Portfolio() {
         </div>
       </section>
 
+      <section className="border-y border-white/10 bg-white/[0.02]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-20">
+          <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
+            Engineering Principles
+          </p>
+
+          <h2 className="text-4xl font-black mb-12">
+            Areas Of Specialization
+          </h2>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              {
+                title: "Data Modeling",
+                items: "Star Schema · SCD2 · Medallion",
+              },
+              {
+                title: "Distributed Processing",
+                items: "Spark · Delta Lake · Databricks",
+              },
+              {
+                title: "Data Quality",
+                items: "dbt Tests · Validation · Monitoring",
+              },
+              {
+                title: "Infrastructure",
+                items: "Terraform · AWS · Automation",
+              },
+              {
+                title: "Analytics Engineering",
+                items: "PowerBI · Python",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="p-8 rounded-3xl border border-white/10 bg-black/40"
+              >
+                <h3 className="text-xl font-bold mb-4">
+                  {item.title}
+                </h3>
+            
+                <p className="text-gray-400">
+                  {item.items}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       {/* Experience */}
       <section className="border-y border-white/10 bg-white/[0.02]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
@@ -399,10 +461,10 @@ export default function Portfolio() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 lg:py-24">
         <div className="mb-16">
           <p className="text-indigo-400 uppercase tracking-[0.3em] text-sm mb-4">
-            Featured Project
+            Featured Engineering Projects
           </p>
           <h2 className="text-4xl font-black">
-            Production-Grade Engineering
+             Data Platforms & Analytics Products
           </h2>
         </div>
 

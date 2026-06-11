@@ -13,8 +13,24 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Devender Kataria",
-  description: "Data Engineer Portfolio",
+  title:
+    "Devender Kataria | Data Engineer | AWS | Databricks | Spark | PowerBI",
+
+  description:
+    "Portfolio of Devender Kataria. Data Engineer specializing in AWS, Spark, Databricks, Airflow, dbt, PowerBI, analytics engineering and cloud-native data platforms.",
+
+  keywords: [
+    "Data Engineer",
+    "AWS",
+    "Databricks",
+    "Spark",
+    "Airflow",
+    "dbt",
+    "Python",
+    "PowerBI",
+    "Analytics Engineer",
+    "Data Platform",
+  ],
 };
 
 export default function RootLayout({
